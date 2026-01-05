@@ -1,0 +1,7 @@
+{
+  "name": "Grocer - Fresh Deliveries",
+  "description": "A modern, high-performance grocery shopping application featuring a seamless shopping experience, real-time cart updates, and elegant product visualizations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
